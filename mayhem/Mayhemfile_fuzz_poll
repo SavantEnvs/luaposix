@@ -1,0 +1,6 @@
+project: savantenvs/luaposix
+target: fuzz_poll
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_poll
+    libfuzzer: true
+    timeout: 5

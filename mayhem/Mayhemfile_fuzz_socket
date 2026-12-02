@@ -1,0 +1,6 @@
+project: savantenvs/luaposix
+target: fuzz_socket
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_socket
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+project: savantenvs/luaposix
+target: fuzz_msg
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_msg
+    libfuzzer: true
+    timeout: 5

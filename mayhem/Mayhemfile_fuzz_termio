@@ -1,0 +1,6 @@
+project: savantenvs/luaposix
+target: fuzz_termio
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_termio
+    libfuzzer: true
+    timeout: 5
